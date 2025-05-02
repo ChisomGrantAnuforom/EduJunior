@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class UserHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/UserServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/UserServices.asmx";
 
     public JSONObject GetUserByEmailAndPassword(String email, String password)
     {

@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class TermHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/TermServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/TermServices.asmx";
 
     public ArrayList<JSONObject> GetAllTerms()
     {

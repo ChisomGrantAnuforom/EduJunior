@@ -12,7 +12,7 @@ import java.util.ArrayList;
 
 public class PaymentRequestHttpServiceAdapter {
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/PaymentRequestServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/PaymentRequestServices.asmx";
 
     public ArrayList<JSONObject> GetAllPaymentRequest()
     {

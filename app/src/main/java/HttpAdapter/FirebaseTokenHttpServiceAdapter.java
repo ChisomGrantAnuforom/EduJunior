@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class FirebaseTokenHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/FirebaseTokenServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/FirebaseTokenServices.asmx";
 
 
     public ArrayList<JSONObject> GetAllFirebaseToken()

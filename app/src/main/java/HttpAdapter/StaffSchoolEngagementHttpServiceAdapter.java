@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class StaffSchoolEngagementHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/StaffSchoolEngagementServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/StaffSchoolEngagementServices.asmx";
 
     public ArrayList<JSONObject> GetAllStaffSchoolEngagements()
     {

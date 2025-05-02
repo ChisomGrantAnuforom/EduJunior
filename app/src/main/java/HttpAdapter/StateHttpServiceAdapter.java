@@ -17,7 +17,7 @@ import java.util.ArrayList;
 public class StateHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/StateServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/StateServices.asmx";
 
     public ArrayList<JSONObject> GetAllStates()
     {

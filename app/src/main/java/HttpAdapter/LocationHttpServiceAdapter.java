@@ -12,7 +12,7 @@ import java.util.ArrayList;
 
 public class LocationHttpServiceAdapter {
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/LocationServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/LocationServices.asmx";
 
     public ArrayList<JSONObject> GetAllLocations()
     {

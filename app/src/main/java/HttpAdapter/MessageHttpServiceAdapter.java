@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class MessageHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/MessageServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/MessageServices.asmx";
 
     public ArrayList<JSONObject> GetAllMessages()
     {

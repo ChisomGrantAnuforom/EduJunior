@@ -17,7 +17,7 @@ import java.util.ArrayList;
 public class ParentHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/ParentServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/ParentServices.asmx";
 
     public ArrayList<JSONObject> GetAllParents()
     {

@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class MessageUserPegHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/MessageUserPegServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/MessageUserPegServices.asmx";
 
     public ArrayList<JSONObject> GetAllMessageUserPeg()
     {

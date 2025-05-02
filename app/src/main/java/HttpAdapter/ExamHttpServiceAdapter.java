@@ -12,7 +12,7 @@ import java.util.ArrayList;
 
 public class ExamHttpServiceAdapter {
 
-    String SOAP_ADDRESS ="http://edujunior.co.uk/WebServices/ExamServices.asmx";
+    String SOAP_ADDRESS ="http://edujunior.net/WebServices/ExamServices.asmx";
 
 
     public ArrayList<JSONObject> GetAllExams()
