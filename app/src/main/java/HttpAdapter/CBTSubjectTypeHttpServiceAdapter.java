@@ -53,8 +53,6 @@ public class CBTSubjectTypeHttpServiceAdapter {
 
 					jsonObj = (JSONObject)aryJSONStrings.getJSONObject(i);
 
-
-
 				}
 
 				//response = jsonObj.get("Email");
