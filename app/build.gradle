@@ -35,6 +35,8 @@ android {
     }
     namespace 'org.landoria.mac.edujunior'
 
+
+
 }
 
 dependencies {

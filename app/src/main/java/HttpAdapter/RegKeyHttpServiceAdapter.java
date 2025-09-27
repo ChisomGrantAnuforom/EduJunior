@@ -10,7 +10,7 @@ import org.ksoap2.transport.HttpTransportSE;
 public class RegKeyHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.net/WebServices/RegKeyServices.asmx";
+    String SOAP_ADDRESS ="http://83.147.39.216:90/WebServices/RegKeyServices.asmx";
 
     public JSONObject GetRegKeyByRegKeyDetail(String regKeyDetail)
     {

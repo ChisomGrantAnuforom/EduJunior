@@ -12,7 +12,7 @@ import java.util.ArrayList;
 public class CBTExamHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS = "http://edujunior.net/WebServices/TEExamServices.asmx";
+    String SOAP_ADDRESS = "http://83.147.39.216:90/WebServices/TEExamServices.asmx";
 
     public JSONObject GetExamByExamId(String examId)
     {

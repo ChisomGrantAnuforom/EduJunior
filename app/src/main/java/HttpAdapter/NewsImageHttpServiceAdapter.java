@@ -12,7 +12,7 @@ import java.util.ArrayList;
 
 public class NewsImageHttpServiceAdapter {
 
-    String SOAP_ADDRESS ="http://edujunior.net/WebServices/NewsImageServices.asmx";
+    String SOAP_ADDRESS ="http://83.147.39.216:90/WebServices/NewsImageServices.asmx";
 
     public JSONObject GetNewsImageById(String newsImageId)
     {

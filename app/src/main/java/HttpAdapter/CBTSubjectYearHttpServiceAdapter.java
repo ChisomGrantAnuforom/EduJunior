@@ -12,7 +12,7 @@ import java.util.ArrayList;
 public class CBTSubjectYearHttpServiceAdapter {
 
 
-	String SOAP_ADDRESS = "http://edujunior.net/WebServices/TESubjectYearServices.asmx";
+	String SOAP_ADDRESS = "http://83.147.39.216:90/WebServices/TESubjectYearServices.asmx";
 
 	public JSONObject GetSubjectYearBySubjectIdAndYearId(String subjectId, String yearId)
 	{ 

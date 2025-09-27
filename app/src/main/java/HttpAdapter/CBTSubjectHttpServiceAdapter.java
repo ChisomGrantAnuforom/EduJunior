@@ -13,7 +13,7 @@ public class CBTSubjectHttpServiceAdapter {
 
 
 
-    String SOAP_ADDRESS = "http://edujunior.net/WebServices/TESubjectServices.asmx";
+    String SOAP_ADDRESS = "http://83.147.39.216:90/WebServices/TESubjectServices.asmx";
 
     public JSONObject GetSubjectBySubjectId(String subjectId)
     {

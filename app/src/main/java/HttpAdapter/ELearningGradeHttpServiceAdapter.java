@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class ELearningGradeHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.net/WebServices/ELearningGradeServices.asmx";
+    String SOAP_ADDRESS ="http://83.147.39.216:90/WebServices/ELearningGradeServices.asmx";
 
 
     public ArrayList<JSONObject> GetAllELearningGrades()

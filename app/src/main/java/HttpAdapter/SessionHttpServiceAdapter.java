@@ -12,7 +12,7 @@ import java.util.ArrayList;
 
 public class SessionHttpServiceAdapter {
 
-    String SOAP_ADDRESS ="http://edujunior.net/WebServices/SessionServices.asmx";
+    String SOAP_ADDRESS ="http://83.147.39.216:90/WebServices/SessionServices.asmx";
 
     public ArrayList<JSONObject> GetAllSessions()
     {

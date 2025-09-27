@@ -12,7 +12,7 @@ import java.util.ArrayList;
 public class CBTQuestionOptionHttpServiceAdapter {
 
 
-	String SOAP_ADDRESS = "http://edujunior.net/WebServices/TEQuestionOptionServices.asmx";
+	String SOAP_ADDRESS = "http://83.147.39.216:90/WebServices/TEQuestionOptionServices.asmx";
 
 	public JSONObject GetQuestionOptionByQuestionIdAndOptionName(String questionId, String optionName)
 	{ 

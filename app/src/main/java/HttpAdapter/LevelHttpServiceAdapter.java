@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class LevelHttpServiceAdapter {
 
 
-    String SOAP_ADDRESS ="http://edujunior.net/WebServices/LevelServices.asmx";
+    String SOAP_ADDRESS ="http://83.147.39.216:90/WebServices/LevelServices.asmx";
 
 
     public ArrayList<JSONObject> GetAllLevels()
